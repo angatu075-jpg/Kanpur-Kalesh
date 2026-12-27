@@ -1,0 +1,24 @@
+{
+ "name": "kanpur-auto-kalesh",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "dev": "vite",
+  "build": "tsc --noEmit && vite build",
+  "preview": "vite preview",
+  "play": "vite build && tsx server/index.ts",
+  "server": "tsx server/index.ts"
+ },
+ "dependencies": {
+  "three": "0.169.0",
+  "ws": "8.23.2",
+  "tsx": "4.23.16"
+ },
+ "devDependencies": {
+  "@types/three": "0.169.0",
+  "typescript": "5.6.3",
+  "vite": "6.4.6",
+  "@types/ws": "8.5.13",
+  "@types/node": "22.10.2"
+ }
+}
